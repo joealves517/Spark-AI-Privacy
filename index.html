@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Spark AI - Web Copilot & Summarizer</title>
+  <meta name="description" content="Privacy Policy for Spark AI Chrome Extension. Learn how we collect, use, store, and protect your data." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #09090b;
+      --card: #18181b;
+      --border: #27272a;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.12);
+      --max-w: 760px;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .header .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .effective-date {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+      background: var(--card);
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+
+    /* Sections */
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.3px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 24px;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    /* Info Cards */
+    .info-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+
+    .info-card.highlight {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .info-card h4 {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    /* Data Table */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .data-table th {
+      background: var(--card);
+      font-weight: 600;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--muted);
+    }
+
+    .data-table td {
+      color: var(--text);
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.3px;
+    }
+
+    .badge-local {
+      background: rgba(34, 197, 94, 0.15);
+      color: #4ade80;
+    }
+
+    .badge-server {
+      background: rgba(59, 130, 246, 0.15);
+      color: #60a5fa;
+    }
+
+    .badge-optional {
+      background: rgba(168, 85, 247, 0.15);
+      color: #c084fc;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      background: var(--card);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+      font-family: 'SF Mono', 'Fira Code', monospace;
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 32px 16px 60px; }
+      .header h1 { font-size: 22px; }
+      h2 { font-size: 18px; }
+      .data-table { font-size: 13px; }
+      .data-table th, .data-table td { padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-badge">✦ Chrome Extension</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Spark AI — Web Copilot & Summarizer</p>
+      <div class="effective-date">Effective Date: May 10, 2026</div>
+    </div>
+
+    <!-- 1. Introduction -->
+    <h2>1. Introduction</h2>
+    <p>
+      This Privacy Policy explains how <strong>Spark AI — Web Copilot & Summarizer</strong> 
+      (referred to as "Spark AI", "the Extension", "we", "our", or "us") collects, uses, stores, 
+      shares, and protects your personal and non-personal data. We are committed to transparency 
+      and user privacy. By installing and using Spark AI, you agree to the practices described in this policy.
+    </p>
+
+    <div class="info-card highlight">
+      <h4>🔒 Our Core Privacy Principle</h4>
+      <p>
+        Spark AI is designed with a <strong>privacy-first architecture</strong>. We collect only 
+        the minimum data necessary to provide AI-powered features. We do not sell, rent, or trade 
+        your personal data to any third party. We do not use your data for advertising purposes.
+      </p>
+    </div>
+
+    <!-- 2. Data We Collect -->
+    <h2>2. Data We Collect</h2>
+    <p>Below is a comprehensive overview of all data types the Extension collects and processes:</p>
+
+    <h3>2.1. Authentication Data (Optional — only when you sign in)</h3>
+    <p>When you choose to sign in with Google, we collect the following via Google OAuth 2.0:</p>
+    <ul>
+      <li><strong>Google Account email address</strong></li>
+      <li><strong>Display name</strong> (from your Google profile)</li>
+      <li><strong>Profile photo URL</strong> (from your Google profile)</li>
+      <li><strong>Unique user identifier</strong> (generated by our authentication provider, Supabase)</li>
+    </ul>
+    <p>
+      We request the OAuth scopes <code>openid</code>, <code>profile</code>, and <code>email</code>. 
+      We do <strong>not</strong> request access to your Google Drive, Gmail, Contacts, Calendar, 
+      or any other Google service beyond basic profile information.
+    </p>
+
+    <h3>2.2. Webpage Content (Processed Temporarily)</h3>
+    <p>To provide AI-powered features such as summarization, Q&A, and text analysis, the Extension reads and processes:</p>
+    <ul>
+      <li><strong>Visible text content</strong> of the webpage you are actively viewing</li>
+      <li><strong>YouTube video transcripts</strong> (extracted from YouTube's publicly available caption tracks)</li>
+      <li><strong>PDF document text</strong> (extracted client-side when you view a PDF in the browser)</li>
+      <li><strong>Selected text</strong> on a page (only when you use the selection toolbar)</li>
+      <li><strong>Page title and URL</strong> of the active tab</li>
+    </ul>
+
+    <div class="info-card">
+      <h4>ℹ️ Important</h4>
+      <p>
+        Page content is only read when you actively interact with Spark AI (e.g., open the side panel, 
+        use the selection toolbar, or trigger a quick action). The Extension does <strong>not</strong> 
+        passively monitor, scrape, or log your browsing activity in the background.
+      </p>
+    </div>
+
+    <h3>2.3. Chat History (Stored Locally)</h3>
+    <p>Your conversations with the AI assistant are stored in your browser's local IndexedDB database:</p>
+    <ul>
+      <li><strong>Chat messages</strong> (your questions and AI responses)</li>
+      <li><strong>Session metadata</strong> (title, creation time, last updated time)</li>
+      <li><strong>Source context</strong> (which page URL was associated with each conversation)</li>
+    </ul>
+
+    <h3>2.4. User Preferences (Stored Locally)</h3>
+    <p>The Extension stores your settings in <code>chrome.storage.local</code>:</p>
+    <ul>
+      <li><strong>Theme preference</strong> (light/dark mode)</li>
+      <li><strong>Feature toggles</strong> (selection menu, side dock, image overlay, Google Search AI, Quick Access on/off)</li>
+      <li><strong>Custom AI prompts</strong> you create</li>
+    </ul>
+
+    <h3>2.5. Usage Telemetry (Local Only — No Network Transmission)</h3>
+    <p>
+      Spark AI collects lightweight, anonymous usage statistics stored <strong>entirely on your device</strong> 
+      in <code>chrome.storage.local</code>. This data is <strong>never transmitted</strong> to any server.
+    </p>
+    <ul>
+      <li>Aggregate counts: total chats sent, pages analyzed, summaries requested</li>
+      <li>First and last usage timestamps</li>
+      <li>Error occurrence counts</li>
+    </ul>
+
+    <h3>2.6. Temporary Visual Data</h3>
+    <p>When you use the "Area Capture" or "Ask about image" feature:</p>
+    <ul>
+      <li>A <strong>screenshot</strong> of the visible browser tab or a selected region is captured</li>
+      <li>This image is transmitted to the AI backend for analysis and is <strong>not stored persistently</strong> on our servers</li>
+    </ul>
+
+    <!-- 3. Data Storage Summary -->
+    <h2>3. Data Storage Summary</h2>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data Type</th>
+          <th>Storage Location</th>
+          <th>Retention</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Chat history</td>
+          <td><span class="badge badge-local">Local</span> IndexedDB</td>
+          <td>Until you delete it or sign out</td>
+        </tr>
+        <tr>
+          <td>User preferences</td>
+          <td><span class="badge badge-local">Local</span> chrome.storage</td>
+          <td>Until you change or uninstall</td>
+        </tr>
+        <tr>
+          <td>Usage telemetry</td>
+          <td><span class="badge badge-local">Local</span> chrome.storage</td>
+          <td>Until you clear data or uninstall</td>
+        </tr>
+        <tr>
+          <td>Page content cache</td>
+          <td><span class="badge badge-local">Local</span> IndexedDB</td>
+          <td>30-minute TTL, auto-expires</td>
+        </tr>
+        <tr>
+          <td>Auth session tokens</td>
+          <td><span class="badge badge-local">Local</span> localStorage</td>
+          <td>Until sign out</td>
+        </tr>
+        <tr>
+          <td>User account info</td>
+          <td><span class="badge badge-server">Server</span> Supabase</td>
+          <td>Until account deletion</td>
+        </tr>
+        <tr>
+          <td>Chat history (synced)</td>
+          <td><span class="badge badge-server">Server</span> Supabase</td>
+          <td>Until you delete it or request removal</td>
+        </tr>
+        <tr>
+          <td>AI credit balance</td>
+          <td><span class="badge badge-server">Server</span> Cloud API</td>
+          <td>Active account lifecycle</td>
+        </tr>
+        <tr>
+          <td>Page content sent to AI</td>
+          <td><span class="badge badge-server">Server</span> Cloud Run</td>
+          <td>Not stored — processed in real-time, discarded after response</td>
+        </tr>
+        <tr>
+          <td>Screenshots / images</td>
+          <td><span class="badge badge-server">Server</span> Cloud Run</td>
+          <td>Not stored — processed in real-time, discarded after response</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 4. How We Use Your Data -->
+    <h2>4. How We Use Your Data</h2>
+    <p>We use the collected data exclusively for the following purposes:</p>
+    <ol>
+      <li><strong>Provide AI-powered features</strong> — Page summarization, Q&A, text rewriting, translation, and other AI actions require sending page content to our secure backend for processing.</li>
+      <li><strong>User authentication</strong> — Your Google account information is used to create and manage your Spark AI account, verify identity, and manage subscription tiers.</li>
+      <li><strong>Chat history synchronization</strong> — If you are signed in, your chat history may be synced to our server (Supabase) so you can access conversations across devices.</li>
+      <li><strong>Credit management</strong> — Track your AI usage credits for free and premium tiers.</li>
+      <li><strong>Improve user experience</strong> — Local telemetry helps us understand which features are used so we can prioritize development (this data never leaves your device).</li>
+    </ol>
+
+    <div class="info-card">
+      <h4>🚫 We Do NOT</h4>
+      <p>
+        • Sell or share your personal data with third parties for advertising or marketing<br/>
+        • Use your browsing history for targeted advertising<br/>
+        • Track your web browsing activity in the background<br/>
+        • Store page content, screenshots, or images on our servers after processing<br/>
+        • Access any Google services beyond basic profile info (no Gmail, Drive, etc.)<br/>
+        • Use any third-party analytics SDK or tracking scripts
+      </p>
+    </div>
+
+    <!-- 5. Data Sharing & Third-Party Services -->
+    <h2>5. Data Sharing & Third-Party Services</h2>
+    <p>Spark AI integrates with the following third-party services to function:</p>
+
+    <h3>5.1. Google OAuth 2.0</h3>
+    <p>Used for user sign-in. We receive your basic profile info (name, email, photo). Governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+    <h3>5.2. Supabase (Authentication & Database)</h3>
+    <p>Our backend authentication and database provider. Stores your user account record and synced chat history. Supabase is SOC 2 Type II compliant. Governed by <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase's Privacy Policy</a>.</p>
+
+    <h3>5.3. Google Cloud Run (AI Processing)</h3>
+    <p>
+      Our AI processing backend runs on Google Cloud Run. When you use AI features, your page content 
+      and queries are sent to this service for real-time processing. Data is transmitted over HTTPS 
+      and is <strong>not persisted</strong> after the response is generated. Governed by 
+      <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">Google Cloud's Privacy Notice</a>.
+    </p>
+
+    <h3>5.4. LemonSqueezy (Payments)</h3>
+    <p>If you choose to upgrade to a premium plan, payment processing is handled by LemonSqueezy. We do not store credit card numbers or financial data. Governed by <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener">LemonSqueezy's Privacy Policy</a>.</p>
+
+    <h3>5.5. Cross-Extension Communication</h3>
+    <p>
+      Spark AI can communicate with our sister extensions (<strong>BlackNote</strong> and <strong>AI Screen Recorder</strong>) 
+      via Chrome's cross-extension messaging API. This is limited to sending text content between 
+      extensions you have installed. No data is shared with any extensions outside our ecosystem, 
+      and only at your explicit action (e.g., "Send to BlackNote").
+    </p>
+
+    <!-- 6. Chrome Extension Permissions -->
+    <h2>6. Chrome Extension Permissions Explained</h2>
+    <p>Spark AI requests the following Chrome permissions. Each is justified below:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>sidePanel</code></td>
+          <td>Opens the Spark AI interface as a Chrome side panel for a non-intrusive browsing experience</td>
+        </tr>
+        <tr>
+          <td><code>activeTab</code></td>
+          <td>Reads the content of the currently active tab when you interact with Spark AI (e.g., summarize, chat)</td>
+        </tr>
+        <tr>
+          <td><code>tabs</code></td>
+          <td>Detects tab URL changes to update the AI context and manages tab lifecycle for state cleanup</td>
+        </tr>
+        <tr>
+          <td><code>identity</code></td>
+          <td>Enables Google OAuth sign-in flow within the extension using Chrome's built-in identity API</td>
+        </tr>
+        <tr>
+          <td><code>storage</code></td>
+          <td>Stores user preferences, feature toggle states, and session tokens locally on your device</td>
+        </tr>
+        <tr>
+          <td><code>host_permissions: &lt;all_urls&gt;</code></td>
+          <td>Required so the content script can extract page text, show the floating toolbar, and inject the Quick Access overlay on any webpage you visit. The Extension only activates when you interact with it.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 7. Data Security -->
+    <h2>7. Data Security</h2>
+    <p>We implement the following security measures to protect your data:</p>
+    <ul>
+      <li><strong>Encryption in transit</strong> — All network communication between the Extension and our servers uses HTTPS/TLS encryption</li>
+      <li><strong>Authentication tokens</strong> — Access tokens are securely stored in chrome.storage.local and are never exposed to page scripts</li>
+      <li><strong>Content Security Policy</strong> — The Extension enforces a strict CSP (<code>script-src 'self' 'wasm-unsafe-eval'</code>) preventing injection of unauthorized scripts</li>
+      <li><strong>Shadow DOM isolation</strong> — UI elements injected into web pages use Shadow DOM to prevent data leakage between the Extension and the host page</li>
+      <li><strong>No persistent server-side content storage</strong> — Page content and images sent for AI processing are discarded immediately after generating a response</li>
+      <li><strong>Row-Level Security</strong> — Our Supabase database enforces row-level security (RLS) policies, ensuring users can only access their own data</li>
+    </ul>
+
+    <!-- 8. Data Retention & Deletion -->
+    <h2>8. Data Retention & Deletion</h2>
+    <h3>8.1. Local Data</h3>
+    <p>All locally stored data (chat history, preferences, telemetry, page cache) is automatically deleted when you:</p>
+    <ul>
+      <li>Uninstall the Spark AI extension</li>
+      <li>Clear your browser data for the extension</li>
+      <li>Sign out (chat history is cleared on sign-out)</li>
+    </ul>
+
+    <h3>8.2. Server-Side Data</h3>
+    <p>To request deletion of your server-side data (Supabase account and synced chat history), contact us at <a href="mailto:alvesoscar517@gmail.com">alvesoscar517@gmail.com</a>. We will process deletion requests within 30 days.</p>
+
+    <h3>8.3. AI Processing Data</h3>
+    <p>Page content, screenshots, and images sent to our AI backend are processed in real-time and are <strong>not retained</strong> after the response is delivered. There are no server-side logs of your page content.</p>
+
+    <!-- 9. Children's Privacy -->
+    <h2>9. Children's Privacy</h2>
+    <p>
+      Spark AI is not directed at children under the age of 13. We do not knowingly collect personal 
+      information from children under 13. If we learn that we have collected personal data from a 
+      child under 13, we will take steps to delete it promptly. If you believe your child has provided 
+      us with personal information, please contact us at 
+      <a href="mailto:alvesoscar517@gmail.com">alvesoscar517@gmail.com</a>.
+    </p>
+
+    <!-- 10. Your Rights -->
+    <h2>10. Your Rights</h2>
+    <p>Depending on your jurisdiction, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Right to Access</strong> — Request a copy of the data we hold about you</li>
+      <li><strong>Right to Rectification</strong> — Request correction of inaccurate data</li>
+      <li><strong>Right to Erasure</strong> — Request deletion of your personal data</li>
+      <li><strong>Right to Data Portability</strong> — Request your data in a machine-readable format</li>
+      <li><strong>Right to Object</strong> — Object to certain types of data processing</li>
+      <li><strong>Right to Withdraw Consent</strong> — You can sign out at any time to stop data collection associated with your account</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <a href="mailto:alvesoscar517@gmail.com">alvesoscar517@gmail.com</a>.</p>
+
+    <!-- 11. Changes to This Policy -->
+    <h2>11. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update the 
+      "Effective Date" at the top of this page. Significant changes will be communicated via 
+      the Extension's update notes on the Chrome Web Store. We encourage you to review this 
+      policy periodically.
+    </p>
+
+    <!-- 12. Contact -->
+    <h2>12. Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us:</p>
+    <div class="info-card">
+      <h4>📧 Contact Information</h4>
+      <p>
+        <strong>Email:</strong> <a href="mailto:alvesoscar517@gmail.com">alvesoscar517@gmail.com</a><br/>
+        <strong>Developer:</strong> GraphosAI<br/>
+        <strong>Extension:</strong> Spark AI — Web Copilot & Summarizer<br/>
+        <strong>Chrome Web Store ID:</strong> jaddgjjhbekcjdpmoglkeakpihbmgiah
+      </p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>© 2026 GraphosAI. All rights reserved.</p>
+      <p style="margin-top: 8px;">
+        <a href="https://chromewebstore.google.com/detail/spark-ai/jaddgjjhbekcjdpmoglkeakpihbmgiah" target="_blank" rel="noopener">Chrome Web Store</a>
+      </p>
+    </div>
+
+  </div>
+</body>
+</html>
